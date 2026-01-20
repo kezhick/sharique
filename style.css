@@ -1,0 +1,9 @@
+body {
+    margin: 0;
+    overflow: hidden; /* Скрывает полосу прокрутки */
+}
+
+#canvas-container {
+    width: 100vw;
+    height: 100vh;
+}
